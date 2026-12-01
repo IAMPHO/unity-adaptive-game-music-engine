@@ -9,7 +9,7 @@ A lightweight, **zero-dependency C# Adaptive Game Music Engine** for Unity (Buil
 > **Want 60 ready-to-use Multi-Genre Tracks (240 Lossless 16-bit 44.1 kHz Stereo WAVs: Full, Seamless Loop, 16-Bar Action Loop & Stinger) pre-wired into this engine?**
 > - **Full Suite on Unity Asset Store:** [Adaptive Game Music Engine & Multi-Genre Soundtrack Suite v1.1.0](https://assetstore.unity.com/packages/audio/music/electronic/adaptive-game-music-engine-multi-genre-soundtrack-suite-425634)
 > - **Free 16-WAV Starter Pack on itch.io:** [Download Free Starter Pack](https://iampopo.itch.io/free-10-seamless-game-bgm-starter-pack)
-> - **YouTube Audio & Engine Demos:** [@IAMPOPOStudio](https://www.youtube.com/@IAMPOPOStudio)
+> - **YouTube Live C# Engine Demo (64s):** [Watch Live Demo on YouTube](https://youtu.be/8Qo3NPuFr3Y) | [@IAMPOPOStudio](https://www.youtube.com/@IAMPOPOStudio)
 
 ---
 
