@@ -8,7 +8,7 @@ A lightweight, **zero-dependency C# Adaptive Game Music Engine** for Unity (Buil
 
 > **Want 60 ready-to-use Multi-Genre Tracks (240 Lossless 16-bit 44.1 kHz Stereo WAVs: Full, Seamless Loop, 16-Bar Action Loop & Stinger) pre-wired into this engine?**
 > - **Full Suite on Unity Asset Store:** [Adaptive Game Music Engine & Multi-Genre Soundtrack Suite v1.1.0](https://assetstore.unity.com/packages/audio/music/electronic/adaptive-game-music-engine-multi-genre-soundtrack-suite-425634)
-> - **Free 16-WAV Starter Pack on itch.io:** [Download Free Starter Pack](https://iampopo.itch.io/adaptive-game-music-engine-unity-free-starter)
+> - **Free 16-WAV Starter Pack on itch.io:** [Download Free Starter Pack](https://iampopo.itch.io/free-10-seamless-game-bgm-starter-pack)
 > - **YouTube Audio & Engine Demos:** [@IAMPOPOStudio](https://www.youtube.com/@IAMPOPOStudio)
 
 ---
@@ -31,7 +31,7 @@ A lightweight, **zero-dependency C# Adaptive Game Music Engine** for Unity (Buil
 - **Zero External Dependencies:** Pure UnityEngine C# — works on PC, Console, Mobile, and WebGL across Built-in, URP, and HDRP.
 
 ## Quick Start
-1. Copy `Assets/AdaptiveGameMusicSuite/Scripts/` into your Unity project (or import the [Free Starter `.unitypackage`](https://iampopo.itch.io/adaptive-game-music-engine-unity-free-starter) / [Full 240-WAV Unity Asset Store Package](https://assetstore.unity.com/packages/audio/music/electronic/adaptive-game-music-engine-multi-genre-soundtrack-suite-425634)).
+1. Copy `Assets/AdaptiveGameMusicSuite/Scripts/` into your Unity project (or import the [Free Starter `.unitypackage`](https://iampopo.itch.io/free-10-seamless-game-bgm-starter-pack) / [Full 240-WAV Unity Asset Store Package](https://assetstore.unity.com/packages/audio/music/electronic/adaptive-game-music-engine-multi-genre-soundtrack-suite-425634)).
 2. Create a Soundtrack ScriptableObject via **Right-Click → Create → Adaptive Music**.
 3. Drop `AdaptiveMusicManager` onto a persistent GameObject in your scene and trigger transitions from any gameplay script!
 
